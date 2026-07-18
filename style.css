@@ -1,0 +1,317 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: "Open Sans", sans-serif;
+}
+
+img{
+    max-width: 100%;
+}
+
+/* common styles */
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+
+.common-btn{
+    background-color: #fd6e0aFF;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 15px;
+    font-size: 20px;
+    color: white;
+    border: none;
+}
+
+/* Navbar */
+.hero{
+    background-color: #fff8f3;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+}
+
+
+.logo-r{
+    color: #fd6e0aFF;;
+}
+
+.logo-text{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    gap: 10px;
+}
+
+nav ul li a{
+    text-decoration: none;
+}
+
+
+/* Hero Section */
+.hero-parent-root{
+    background-color: #fff8f3;
+}
+.hero-parent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-left h2{
+    font-size: 65px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.hero-left-p-1{
+    font-weight: 600;
+    font-size: 35px;
+}
+
+.outling-btn{
+    background-color: #fff8f3;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 15px;
+    font-size: 20px;
+    color: #fd6e0aFF;
+    border: 1px solid #fd6e0aFF;
+}
+
+.hero-left-btn-parent{
+    margin-top: 8px;
+}
+
+/* About Section */
+
+.about-parent{
+    background-color: #fff8f3;
+    margin: 70px auto;
+    border-radius: 10px;
+    padding: 45px;
+    text-align: center;
+}
+
+.about-parent p{
+    margin: 10px 0;
+}
+
+.about-box-parent{
+    display: flex ;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.about-box-parent .box{
+    background-color: #f5efeb;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+/* Gallary Section  */
+.my-amazing-parent{
+     text-align: center;
+}
+
+.gallary{
+    display: grid;
+    margin: 20px;
+    gap: 12px;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.gallary img{
+    width: 100%;
+}
+
+
+/* footer  */
+
+/* ==========================
+   Footer
+========================== */
+
+.footer{
+    background:#FFF8F3;
+    padding:100px 0;
+    margin-top:100px;
+}
+
+.footer-container{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:80px;
+    align-items:start;
+}
+
+/* Left */
+
+.footer-left h2,
+.footer-right h2{
+    font-size:36px;
+    color:#181818;
+    margin-bottom:20px;
+}
+
+.footer-left p{
+
+    color:#555;
+    line-height:1.8;
+    margin-bottom:35px;
+    max-width:450px;
+
+}
+
+/* Social Icons */
+
+.footer-social{
+
+    display:flex;
+    gap:18px;
+
+}
+
+.footer-social a{
+
+    width:48px;
+    height:48px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:50%;
+
+    background:white;
+    color:#FD6E0A;
+
+    text-decoration:none;
+
+    font-size:20px;
+
+    transition:.3s;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+
+}
+
+.footer-social a:hover{
+
+    background:#FD6E0A;
+    color:white;
+    transform:translateY(-5px);
+
+}
+
+/* Form */
+
+.footer-right form{
+
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+
+}
+
+.footer-right input,
+.footer-right textarea{
+
+    width:100%;
+    padding:18px 20px;
+
+    border:none;
+    border-radius:10px;
+
+    background:white;
+
+    font-size:16px;
+
+    outline:none;
+
+    transition:.3s;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.05);
+
+}
+
+.footer-right input:focus,
+.footer-right textarea:focus{
+
+    border:2px solid #FD6E0A;
+    box-shadow:0 0 15px rgba(253,110,10,.2);
+
+}
+
+.footer-right textarea{
+
+    resize:none;
+
+}
+
+/* Button */
+
+.common-btn{
+
+    width:180px;
+
+    background:#FD6E0A;
+    color:white;
+
+    border:none;
+
+    padding:16px 30px;
+
+    border-radius:8px;
+
+    font-size:18px;
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.common-btn:hover{
+
+    background:#e55d00;
+    transform:translateY(-3px);
+    box-shadow:0 10px 25px rgba(253,110,10,.35);
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .footer{
+
+        padding:70px 20px;
+
+    }
+
+    .footer-container{
+
+        grid-template-columns:1fr;
+        gap:60px;
+
+    }
+
+    .common-btn{
+
+        width:100%;
+
+    }
+
+}
